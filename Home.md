@@ -1,4 +1,4 @@
-# Dependency
+# Dependencies
 
 * python
   - python2 > 2.7.z
