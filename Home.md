@@ -11,6 +11,10 @@ and git, and is generally expected to work with:
 * git - 1.8, 2.3 <= version <= 2.15
 * svn - 1.6.11 <= version <= 1.9.4
 
+# Versioning
+
+manage_externals is versioned using [semantic versioning](https://semver.org/). Backwards compatibility for determining version changes is based on the public user interface, i.e. externals description file schema, command line options, supported behavior.
+
 # Including manage_externals in other repositories
 
 The most transparent way to deliver manage\_externals to users of a
