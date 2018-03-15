@@ -39,7 +39,7 @@ branch whose head is at the desired tag instead of the tag itself.
 git clone git@github.com:NCAR/manage_externals
 cd manage_externals
 # if a branch head does not exist at the desired tag/commit
-git checkout -b tmp-release manic-v0.8.0
+git checkout -b tmp-release manic-v1.0.0
 cd ..
 git clone git@github.com:some_org/some_repository
 cd some_repository
@@ -48,4 +48,7 @@ cd manage_externals/test
 make test
 cd ../..
 # manually verify manage_externals works as expected with the client externals description files
+./manage_externals/checkout_externals
+./manage_externals/checkout_externals --status
+# etc
 ```
