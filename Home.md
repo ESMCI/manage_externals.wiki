@@ -15,6 +15,11 @@ and git, and is generally expected to work with:
 
 manage_externals is versioned using [semantic versioning](https://semver.org/). Backwards compatibility for determining version changes is based on the public user interface, i.e. externals description file schema, command line options, supported behavior.
 
+# Adding manage_externals to a new repository
+
+The [CIME wiki](https://github.com/ESMCI/cime/wiki/CIME-Git-Workflow#insert-new-external-subtree-into-cime-one-time-setup) includes details on adding a subtree external to a new repository.
+
+
 # Including manage_externals in other repositories
 
 The most transparent way to deliver manage\_externals to users of a
