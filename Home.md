@@ -41,7 +41,7 @@ workflow for including manage\_externals as a subtree is to pull a
 branch whose head is at the desired tag instead of the tag itself.
 
 ```
-git clone git@github.com:NCAR/manage_externals
+git clone git@github.com:ESMCI/manage_externals
 cd manage_externals
 # if a branch head does not exist at the desired tag/commit
 git checkout -b tmp-release manic-v1.0.0
